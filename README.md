@@ -1,64 +1,26 @@
-## 💫 About Me
+<h1 align="center">Antoni Vasilev</h1>
 
-👋 Hello! I'm Antoni.<br>
-🎯 My focus is on mobile application development.<br>
-📚 I am currently developing in the area of
+<p align="center">
+  <b>Full-Stack Developer</b> · Backend · Web · Mobile
+</p>
 
-- Artificial Intelligence and Machine Learning
-- Mobile Application Development
-- Database Management
-- Server Development and Backend Architecture
-
----
-
-## 💻 Tech Stack
-
-### **Languages**
-
-![Java](https://img.shields.io/badge/Java-%f89b24.svg?style=for-the-badge&color=f89b24) 
-![Android](https://img.shields.io/badge/Android-%f89b24.svg?style=for-the-badge&color=a7c83f&logo=android&logoColor=ffffff) 
-![Static Badge](https://img.shields.io/badge/Dart-%0175C2.svg?style=for-the-badge&logo=dart&color=0175C2) 
-![Kotlin](https://img.shields.io/badge/Kotlin-%f89b24.svg?style=for-the-badge&logo=kotlin&color=b22fee&logoColor=ffffff) 
-![C#](https://img.shields.io/badge/C%23-%f89b24.svg?style=for-the-badge&logo=sharp&color=088ad5&logoColor=ffffff) 
-![Python](https://img.shields.io/badge/Python-%f89b24.svg?style=for-the-badge&logo=python&color=ffce41&logoColor=333333) 
-![JavaScript](https://img.shields.io/badge/Javascript-%f89b24.svg?style=for-the-badge&color=f7e025&logo=javascript&logoColor=333333)
-![C](https://img.shields.io/badge/C-%f89b24.svg?style=for-the-badge&color=414ea9&logo=c&logoColor=ffffff)
-![C++](https://img.shields.io/badge/C++-%f89b24.svg?style=for-the-badge&color=41799d&logo=cplusplus&logoColor=ffffff)
-
-### **Frameworks**
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%f89b24.svg?style=for-the-badge&logo=springboot&color=6aad3d&logoColor=ffffff) 
-![Flutter](https://img.shields.io/badge/Flutter-%f89b24.svg?style=for-the-badge&logo=flutter&color=2eb3ef&logoColor=ffffff) 
-![.NET](https://img.shields.io/badge/.NET-%f89b24.svg?style=for-the-badge&color=5632d5) 
-![APS.NET](https://img.shields.io/badge/ASP.NET-%f89b24.svg?style=for-the-badge&color=2b6fc4)
-
-### **Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-%f89b24.svg?style=for-the-badge&logo=mysql&color=ffa820&logoColor=333333) 
-![SQL](https://img.shields.io/badge/SQL-%f89b24.svg?style=for-the-badge&color=dc7939) 
-![Firebird](https://img.shields.io/badge/Firebird-%f89b24.svg?style=for-the-badge&color=f46f14) 
-![Firebase](https://img.shields.io/badge/Firebase-%f89b24.svg?style=for-the-badge&color=de3308&logo=firebase&logoColor=ffffff)
+<p align="center">
+  <a href="https://www.linkedin.com/in/antoni-vasilev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:antonivasilev15@gmail.com"><img src="https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-## 🚀 Latest Projects
+### About
 
-- [MazeGeneratorAndSolver](https://github.com/Antoni-Vasilev/MazeGeneratorAndSolver)
-- [Calculator](https://github.com/Antoni-Vasilev/Calculator)
-- [Snowflake](https://github.com/Antoni-Vasilev/Snowflake)
+Full-stack developer working professionally with **Python (FastAPI)** on the backend and **Flutter** on mobile, along with server setup and maintenance. In personal projects I build with **Spring Boot**, **React** and **Flutter**. Currently expanding into AI and Machine Learning.
 
----
+### Tech Stack
 
-## 📊 GitHub Stats
-
-<div style="display: flex; justify-content: center; align-items: center; gap: 20px">
-
-![Top Lang](https://github-readme-stats.vercel.app/api/top-langs/?username=Antoni-Vasilev&theme=gruvbox&card_width=200&langs_count=5)
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Antoni-Vasilev&show_icons=true&theme=gruvbox&hide_rank=true&card_width=200)
-
-</div>
-
----
-
-✨ **Thanks for stopping by!**
+| Area | Technologies |
+|---|---|
+| **Backend** | ![Python](https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-1f2937?style=flat-square&logo=fastapi&logoColor=white) ![Java](https://img.shields.io/badge/Java-1f2937?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-1f2937?style=flat-square&logo=springboot&logoColor=white) |
+| **Frontend** | ![JavaScript](https://img.shields.io/badge/JavaScript-1f2937?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-1f2937?style=flat-square&logo=react&logoColor=white) |
+| **Mobile** | ![Flutter](https://img.shields.io/badge/Flutter-1f2937?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-1f2937?style=flat-square&logo=dart&logoColor=white) ![Android](https://img.shields.io/badge/Android-1f2937?style=flat-square&logo=android&logoColor=white) |
+| **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-1f2937?style=flat-square&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-1f2937?style=flat-square&logo=firebase&logoColor=white) ![Firebird](https://img.shields.io/badge/Firebird-1f2937?style=flat-square) |
+| **Also familiar with** | ![Kotlin](https://img.shields.io/badge/Kotlin-1f2937?style=flat-square&logo=kotlin&logoColor=white) ![C#](https://img.shields.io/badge/C%23-1f2937?style=flat-square) ![C](https://img.shields.io/badge/C-1f2937?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-1f2937?style=flat-square&logo=cplusplus&logoColor=white) |
